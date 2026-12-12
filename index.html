@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kotha &amp; Pixel — Creative Media &amp; Web Studio (Redesigned)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="template-compare-bar">
+    <span>CO2 + CO3 REDESIGNED TEMPLATE · Editorial Warm Palette &amp; Semantic Grid</span>
+    <a href="../base-template/index.html">Compare Base Template &larr;</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="#hero" class="studio-brand">
+        <span class="brand-mark">KP</span>
+        <span>Kotha &amp; Pixel</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#services">Capabilities</a>
+        <a href="#work">Showcase</a>
+        <a href="#pricing">Packages</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact" class="btn-pill">Book a Studio Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Redesigned Asymmetric Editorial Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <span class="tag-chip">Dhaka Creative Studio · Est. 2026</span>
+          <h1>We craft bold <em>digital stories</em>, motion brands, and fast web products.</h1>
+          <p class="hero-lead">
+            Replacing rigid corporate templates with living brand systems. From interactive UI engineering to 3D product visuals, Kotha &amp; Pixel helps ambitious startups stand out on every screen.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#work" class="btn-solid">Explore Case Studies</a>
+            <a href="#services" class="btn-outline">Our Services</a>
+          </div>
+          <div class="studio-stats">
+            <div><strong>42+</strong><span>Brands Launched</span></div>
+            <div><strong>99.2%</strong><span>Lighthouse Score</span></div>
+            <div><strong>18</strong><span>Design Awards</span></div>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <!-- Custom embedded editorial SVG illustration (guaranteed crisp & offline-safe) -->
+          <svg viewBox="0 0 520 420" role="img" aria-label="Editorial studio design composition">
+            <defs>
+              <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1f2421" />
+                <stop offset="100%" stop-color="#2c332f" />
+              </linearGradient>
+              <linearGradient id="accentWarm" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#e07a5f" />
+                <stop offset="100%" stop-color="#f2cc8f" />
+              </linearGradient>
+            </defs>
+            <rect width="520" height="420" rx="28" fill="url(#bgCard)" />
+            <circle cx="400" cy="110" r="88" fill="url(#accentWarm)" opacity="0.9" />
+            <circle cx="135" cy="300" r="64" fill="#81b29a" opacity="0.75" />
+            <rect x="52" y="64" width="230" height="150" rx="18" fill="#f4f1de" />
+            <rect x="74" y="90" width="120" height="14" rx="7" fill="#1f2421" />
+            <rect x="74" y="116" width="176" height="10" rx="5" fill="#7f877f" />
+            <rect x="74" y="136" width="150" height="10" rx="5" fill="#7f877f" />
+            <rect x="74" y="166" width="84" height="28" rx="14" fill="#e07a5f" />
+            <rect x="198" y="220" width="265" height="146" rx="18" fill="#141816" stroke="#f2cc8f" stroke-opacity="0.35" />
+            <path d="M226 322 L272 276 L318 302 L368 250 L430 286" fill="none" stroke="#81b29a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="368" cy="250" r="7" fill="#f2cc8f" />
+            <text x="224" y="255" fill="#f4f1de" font-family="sans-serif" font-size="14" font-weight="bold">Conversion Lift +64%</text>
+          </svg>
+                  </figure>
+      </div>
+    </section>
+
+    <!-- Customized Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-intro">
+          <span class="kicker">Redesigned Capabilities</span>
+          <h2>Three core pillars engineered for modern brands</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Brand Identity &amp; Typography</h3>
+            <p>Replacing generic system fonts with expressive serif + sans-serif pairings, custom color tokens, and cohesive design systems.</p>
+          </article>
+          <article class="pillar-card featured">
+            <span class="pillar-num">02</span>
+            <h3>Responsive Web Engineering</h3>
+            <p>Semantic HTML5 landmarks paired with fluid CSS Grid layouts that adapt seamlessly from 360px mobile screens to 4K monitors.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Motion &amp; Interactive Media</h3>
+            <p>Micro-interactions, SVG storytelling, and accessible UI components built for high engagement and crisp performance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Filterable Work Showcase (New Customized Section) -->
+    <section class="section tinted" id="work">
+      <div class="container">
+        <div class="section-bar">
+          <div>
+            <span class="kicker">Portfolio Showcase</span>
+            <h2>Selected Client Transformations</h2>
+          </div>
+          <div class="filter-group">
+            <button class="filter-chip active" data-work="all" type="button">All</button>
+            <button class="filter-chip" data-work="branding" type="button">Branding</button>
+            <button class="filter-chip" data-work="web" type="button">Web UI</button>
+            <button class="filter-chip" data-work="motion" type="button">Motion</button>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card" data-work-cat="web">
+            <div class="work-thumb thumb-a"><span>Web UI</span></div>
+            <div class="work-info">
+              <h3>Chaya Tea Roasters</h3>
+              <p>E-commerce storefront redesign boosting mobile checkout completion by 48%.</p>
+            </div>
+          </article>
+          <article class="work-card" data-work-cat="branding">
+            <div class="work-thumb thumb-b"><span>Branding</span></div>
+            <div class="work-info">
+              <h3>Padma Architecture</h3>
+              <p>Minimalist editorial portfolio and custom monogram system for a Dhaka design firm.</p>
+            </div>
+          </article>
+          <article class="work-card" data-work-cat="motion">
+            <div class="work-thumb thumb-c"><span>Motion</span></div>
+            <div class="work-info">
+              <h3>Sonar Festival 2026</h3>
+              <p>Interactive festival schedule, animated SVG posters, and live artist preview cards.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Pricing Toggle -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-bar">
+          <div>
+            <span class="kicker">Transparent Packages</span>
+            <h2>Flexible Studio Plans</h2>
+          </div>
+          <div class="billing-toggle">
+            <span id="monthlyLabel" class="active-bill">Project-Based</span>
+            <button class="switch-btn" id="billingSwitch" type="button" aria-pressed="false" aria-label="Toggle retainer discount">
+              <span class="knob"></span>
+            </button>
+            <span id="retainerLabel">Monthly Retainer (-20%)</span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Starter Refresh</h3>
+            <p class="price-tag"><span data-base="50000">৳50000</span> <small>/ sprint</small></p>
+            <ul>
+              <li>Template HTML/CSS Audit</li>
+              <li>Color &amp; Typography Redesign</li>
+              <li>Mobile Responsiveness Fix</li>
+            </ul>
+            <a href="#contact" class="btn-outline full">Choose Starter</a>
+          </article>
+          <article class="price-card highlight">
+            <span class="popular-badge">Most Popular</span>
+            <h3>Full Studio Redesign</h3>
+            <p class="price-tag"><span data-base="120000">৳120000</span> <small>/ sprint</small></p>
+            <ul>
+              <li>Complete Custom Layout System</li>
+              <li>Interactive JS Components</li>
+              <li>Custom SVG Illustrations</li>
+              <li>Accessibility &amp; Speed Tuning</li>
+            </ul>
+            <a href="#contact" class="btn-solid full">Choose Full Redesign</a>
+          </article>
+          <article class="price-card">
+            <h3>Enterprise Partner</h3>
+            <p class="price-tag"><span data-base="200000">৳200000</span> <small>/ sprint</small></p>
+            <ul>
+              <li>Multi-Page Design System</li>
+              <li>3D &amp; Motion Integration</li>
+              <li>Dedicated Weekly Support</li>
+            </ul>
+            <a href="#contact" class="btn-outline full">Choose Enterprise</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section dark-band" id="testimonials">
+      <div class="container">
+        <span class="kicker light">Client Voices</span>
+        <h2>Why teams switch from generic templates</h2>
+        <div class="quote-grid">
+          <blockquote class="quote-card">
+            <p>"Our old boxed website looked like every other template online. Kotha &amp; Pixel transformed our layout, typography, and mobile flow in under two weeks."</p>
+            <footer>&mdash; Nafisa Tasnim, Founder at Chaya Roasters</footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>"The contrast, hierarchy, and clean component structure immediately lifted user engagement and made our portfolio feel genuinely premium."</p>
+            <footer>&mdash; Tanvir Ahmed, Lead Architect at Padma Studio</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container contact-box">
+        <div>
+          <span class="kicker">Start a Project</span>
+          <h2>Ready to redesign your web presence?</h2>
+          <p>Reach out to discuss custom template transformation, brand UI systems, or responsive front-end builds.</p>
+          <p class="contact-meta"><strong>Studio:</strong> UTTARA SECTOR 4 , Dhaka · <strong>Email:</strong> hello@kothapixel.studio</p>
+        </div>
+        <form class="studio-form" id="studioForm">
+          <input type="text" id="clientName" placeholder="Your Name" required />
+          <input type="email" id="clientEmail" placeholder="Email Address" required />
+          <textarea id="clientGoal" rows="3" placeholder="What would you like to redesign?" required></textarea>
+          <button type="submit" class="btn-solid">Request Consultation</button>
+          <p class="form-note" id="studioFormNote"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 Kotha &amp; Pixel Studio · Customized &amp; Redesigned Web Engineering Lab Project</p>
+      <a href="../base-template/index.html">Inspect Original Base Template</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
